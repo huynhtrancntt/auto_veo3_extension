@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "Auto Download 1080p",
+    "version": "1.2",
+    "description": "Tự động tải video 1080p với Start/Stop và log realtime trên UI.",
+    "permissions": [
+        "sidePanel",
+        "activeTab",
+        "scripting",
+        "tabs"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_title": "Auto Download 1080p"
+    },
+    "side_panel": {
+        "default_path": "sidepanel.html"
+    }
+}
